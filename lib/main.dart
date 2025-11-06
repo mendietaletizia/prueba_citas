@@ -15,6 +15,9 @@ import 'pages/vehiculo_detail_page.dart';
 import 'pages/reconocimiento_page.dart';
 import 'pages/ordenes_page.dart';
 import 'pages/crear_orden_page.dart';
+import 'pages/citas_page.dart';
+import 'pages/cita_form_page.dart';
+import 'pages/cita_detail_page.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -91,6 +94,9 @@ class _MyAppState extends State<MyApp> {
         "/reconocimiento": (context) => const ReconocimientoPage(),
         "/ordenes": (context) => const OrdenesPage(),
         "/crear-orden": (context) => const CrearOrdenPage(),
+        "/citas": (context) => const CitasPage(),
+        "/cita-form": (context) => const CitaFormPage(),
+        "/cita-detalle": (context) => const CitaDetailPage(),
       },
     );
   }
